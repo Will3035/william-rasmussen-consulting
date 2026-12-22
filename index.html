@@ -3,80 +3,79 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101b2c">
-  <meta name="description" content="William Rasmussen Consulting – uafhængig rådgivning, forretningsforståelse og analytisk sparring til virksomheder og mennesker med ambitioner.">
-  <title>William Rasmussen Consulting</title>
+  <meta name="theme-color" content="#17251f">
+  <meta name="description" content="William Rasmussen Consulting – personlig og engageret sparring om økonomi og forretning for mindre virksomheder.">
+  <title>William Rasmussen Consulting | Personlig sparring om økonomi og forretning</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
   <style>
-    :root{--navy:#101b2c;--navy2:#17263b;--gold:#c7a76c;--ink:#172033;--muted:#667085;--paper:#f7f7f5;--white:#fff}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:'DM Sans',sans-serif;background:var(--paper);line-height:1.65}
+    :root{--forest:#17251f;--forest2:#22362d;--sage:#dce5dc;--gold:#bd9d66;--ink:#243129;--muted:#66736b;--paper:#f7f6f1;--white:#fff;--line:#e7e5dc}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:'DM Sans',sans-serif;background:var(--paper);line-height:1.7}
     a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 48px));margin:auto}
     header{position:absolute;inset:0 0 auto;z-index:5;color:white}.nav{height:94px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff25}
-    .brand{display:flex;align-items:center;gap:13px;font-size:12px;letter-spacing:2px;text-transform:uppercase;font-weight:600}.monogram{width:42px;height:42px;border:1px solid var(--gold);display:grid;place-items:center;color:var(--gold);font-family:'Playfair Display',serif;font-size:17px;letter-spacing:0}
-    .navlinks{display:flex;gap:34px;font-size:12px;letter-spacing:1px;text-transform:uppercase;color:#e5e8ed}.navlinks a:hover{color:var(--gold)}
-    .hero{min-height:760px;background:linear-gradient(110deg,rgba(13,25,42,.98) 0%,rgba(16,30,49,.94) 56%,rgba(16,30,49,.78) 100%),radial-gradient(ellipse at 82% 35%,#52627a 0%,#17263b 44%,#101b2c 80%);color:white;display:flex;align-items:center;padding:150px 0 100px;position:relative;overflow:hidden}
-    .hero:after{content:"WR";position:absolute;right:3%;bottom:-115px;font:600 clamp(250px,38vw,520px)/1 'Playfair Display',serif;color:#ffffff08;pointer-events:none}
-    .hero img,.hero-photo,.portrait img{display:none!important}
-    .hero-layout{position:relative;z-index:1;display:block}.hero-inner{position:relative;z-index:1;max-width:820px}.eyebrow{color:var(--gold);font-size:11px;letter-spacing:3px;text-transform:uppercase;font-weight:700;display:flex;align-items:center;gap:14px}.eyebrow:before{content:"";width:38px;height:1px;background:var(--gold)}
-    h1,h2,h3{font-family:'Playfair Display',serif;font-weight:500;line-height:1.13}h1{font-size:clamp(48px,7vw,82px);margin:28px 0 24px;letter-spacing:-1.5px}h1 span{color:var(--gold);font-style:italic}
-    .hero p{max-width:570px;color:#c5ccd6;font-size:17px;line-height:1.85;margin:0 0 37px}
-    .actions{display:flex;gap:14px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;padding:15px 25px;border:1px solid var(--gold);font-size:11px;letter-spacing:1.5px;text-transform:uppercase;font-weight:700;transition:.2s}.btn.primary{background:var(--gold);color:var(--navy)}.btn:hover{transform:translateY(-2px);background:#d6bb8a;color:var(--navy)}
-    .section{padding:110px 0}.section-label{color:#a48149;font-size:11px;letter-spacing:2.5px;text-transform:uppercase;font-weight:700}.section h2{font-size:clamp(36px,4.7vw,54px);margin:17px 0 22px;color:var(--navy)}.lead{font-size:17px;color:var(--muted);max-width:690px;line-height:1.9}
-    .intro-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:90px;align-items:center}.quote{border-left:2px solid var(--gold);padding:8px 0 8px 28px;color:var(--navy);font:italic 25px/1.5 'Playfair Display',serif}
-    .services{background:#fff}.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:55px}.service{border:1px solid #e8e7e2;padding:35px 30px;min-height:255px;transition:.25s}.service:hover{border-color:var(--gold);transform:translateY(-4px)}.number{font:500 14px 'Playfair Display',serif;color:var(--gold)}.service h3{font-size:24px;color:var(--navy);margin:23px 0 12px}.service p{color:var(--muted);font-size:14px;line-height:1.8;margin:0}
-    .approach{background:var(--navy);color:white}.approach h2{color:white}.approach .lead{color:#c1c9d4}.approach-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:42px;margin-top:55px}.approach-item{border-top:1px solid #ffffff35;padding-top:22px}.approach-item h3{font-size:22px;color:var(--gold);margin:0 0 12px}.approach-item p{color:#bfc7d2;font-size:14px;line-height:1.8;margin:0}
-    .about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:80px;align-items:center}.portrait{min-height:300px;background:linear-gradient(145deg,#d9d4ca,#aeb3b7);position:relative;display:grid;place-items:center;overflow:hidden}.portrait:before{content:"WR";font:600 120px 'Playfair Display',serif;color:#ffffff65}.portrait small{position:absolute;bottom:18px;left:20px;color:#263348;font-size:10px;letter-spacing:2px;text-transform:uppercase}
-    .contact{background:#f0eee9}.contact-row{display:flex;justify-content:space-between;align-items:center;gap:40px}.contact h2{max-width:650px}.contact p{color:var(--muted);max-width:550px}
-    footer{background:#0b1421;color:#aab2bf;padding:30px 0;font-size:12px}.footer-row{display:flex;justify-content:space-between;gap:20px;align-items:center}.footer-brand{color:white;letter-spacing:1.5px;text-transform:uppercase}
-    @media(max-width:760px){.wrap{width:min(100% - 36px,600px)}.nav{height:76px}.navlinks{gap:14px;font-size:10px}.navlinks a:nth-child(2){display:none}.brand{font-size:10px;letter-spacing:1px}.monogram{width:36px;height:36px}.hero{min-height:700px}.hero p{font-size:15px}.section{padding:78px 0}.intro-grid,.about-grid{grid-template-columns:1fr;gap:38px}.service-grid,.approach-grid{grid-template-columns:1fr;gap:15px}.service{min-height:auto}.portrait{min-height:280px}.contact-row{align-items:flex-start;flex-direction:column}.footer-row{flex-direction:column;align-items:flex-start}}
+    .brand{display:flex;align-items:center;gap:13px;font-size:12px;letter-spacing:1.8px;text-transform:uppercase;font-weight:700;line-height:1.5}.monogram{width:42px;height:42px;border:1px solid var(--gold);display:grid;place-items:center;color:var(--gold);font-family:'Playfair Display',serif;font-size:17px;letter-spacing:0}
+    .navlinks{display:flex;gap:32px;font-size:12px;letter-spacing:1px;text-transform:uppercase;color:#e5e9e5}.navlinks a:hover{color:#e2c58d}
+    .hero{min-height:720px;background:radial-gradient(ellipse at 82% 18%,#35483d 0%,var(--forest2) 28%,var(--forest) 72%);color:white;display:flex;align-items:center;padding:155px 0 105px;position:relative;overflow:hidden}
+    .hero:after{content:"WR";position:absolute;right:2%;bottom:-125px;font:600 clamp(250px,38vw,510px)/1 'Playfair Display',serif;color:#ffffff08;pointer-events:none}
+    .hero-inner{position:relative;z-index:1;max-width:790px}.eyebrow{color:#dfc28b;font-size:11px;letter-spacing:2.8px;text-transform:uppercase;font-weight:700;display:flex;align-items:center;gap:14px}.eyebrow:before{content:"";width:34px;height:1px;background:var(--gold)}
+    h1,h2,h3{font-family:'Playfair Display',serif;font-weight:500;line-height:1.16}h1{font-size:clamp(48px,7vw,78px);margin:28px 0 23px;letter-spacing:-1.4px}h1 span{color:#d5b77e;font-style:italic}
+    .hero p{max-width:620px;color:#d4ddd6;font-size:17px;line-height:1.9;margin:0 0 34px}
+    .actions{display:flex;gap:13px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 22px;border:1px solid #d5b77e;border-radius:3px;font-size:11px;letter-spacing:1.2px;text-transform:uppercase;font-weight:700;transition:.2s}.btn.primary{background:#d5b77e;color:#17251f}.btn:hover{transform:translateY(-2px);background:#e5cea0;color:var(--forest)}
+    .section{padding:105px 0}.section-label{color:#987a48;font-size:11px;letter-spacing:2.2px;text-transform:uppercase;font-weight:700}.section h2{font-size:clamp(35px,4.5vw,51px);margin:15px 0 20px;color:var(--forest)}.lead{font-size:16px;color:var(--muted);max-width:720px;line-height:1.95}
+    .intro-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:75px;align-items:center}.quote{border-left:2px solid var(--gold);padding:8px 0 8px 25px;color:var(--forest);font:italic 23px/1.5 'Playfair Display',serif}
+    .services{background:#fff}.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:45px}.service{border:1px solid var(--line);border-radius:5px;padding:30px 27px;min-height:250px;background:#fff;transition:.22s}.service:hover{border-color:#c8b487;transform:translateY(-3px);box-shadow:0 12px 30px #1c2b2010}.number{font:500 14px 'Playfair Display',serif;color:#a98a54}.service h3{font-size:23px;color:var(--forest);margin:20px 0 10px}.service p{color:var(--muted);font-size:14px;line-height:1.85;margin:0}
+    .approach{background:var(--sage)}.approach h2{color:var(--forest)}.approach .lead{color:#59675e}.approach-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:35px;margin-top:43px}.approach-item{border-top:1px solid #aebcaf;padding-top:20px}.approach-item h3{font-size:21px;color:var(--forest);margin:0 0 10px}.approach-item p{color:#59675e;font-size:14px;line-height:1.85;margin:0}
+    .about-grid{display:grid;grid-template-columns:1fr .85fr;gap:75px;align-items:center}.about-note{background:#eeeee7;border-radius:5px;padding:32px}.about-note .note-mark{font:italic 48px 'Playfair Display',serif;color:#b2925d}.about-note p{font:italic 19px/1.65 'Playfair Display',serif;color:var(--forest);margin:8px 0 0}
+    .contact{background:#fff}.contact-row{display:flex;justify-content:space-between;align-items:center;gap:40px}.contact h2{max-width:650px}.contact p{color:var(--muted);max-width:570px}
+    footer{background:#111c17;color:#b9c3ba;padding:28px 0;font-size:12px}.footer-row{display:flex;justify-content:space-between;gap:20px;align-items:center}.footer-brand{color:white;letter-spacing:1.3px;text-transform:uppercase}
+    @media(max-width:760px){.wrap{width:min(100% - 36px,600px)}.nav{height:76px}.navlinks{gap:13px;font-size:9px}.navlinks a:nth-child(2){display:none}.brand{font-size:10px;letter-spacing:1px}.monogram{width:36px;height:36px}.hero{min-height:690px}.hero p{font-size:15px}.section{padding:76px 0}.intro-grid,.about-grid{grid-template-columns:1fr;gap:35px}.service-grid,.approach-grid{grid-template-columns:1fr;gap:14px}.service{min-height:auto}.contact-row{align-items:flex-start;flex-direction:column}.footer-row{flex-direction:column;align-items:flex-start}}
   </style>
 </head>
 <body>
   <header><div class="wrap nav">
     <a class="brand" href="#top"><span class="monogram">WR</span><span>William Rasmussen<br>Consulting</span></a>
-    <nav class="navlinks" aria-label="Hovednavigation"><a href="#ydelser">Ydelser</a><a href="#om">Om</a><a href="#tilgang">Tilgang</a><a href="#kontakt">Kontakt</a></nav>
+    <nav class="navlinks" aria-label="Hovednavigation"><a href="#ydelser">Ydelser</a><a href="#om">Om mig</a><a href="#tilgang">Min tilgang</a><a href="#kontakt">Kontakt</a></nav>
   </div></header>
   <main>
-    <section class="hero" id="top"><div class="wrap"><div class="hero-layout"><div class="hero-inner">
-      <div class="eyebrow">Uafhængig rådgivning</div>
-      <h1>Klarhed til at træffe<br><span>de rigtige beslutninger.</span></h1>
-      <p>William Rasmussen Consulting tilbyder personlig og analytisk sparring med fokus på forretningsforståelse, struktur og langsigtet værdiskabelse.</p>
-      <div class="actions"><a class="btn primary" href="#kontakt">Tag en uforpligtende snak</a><a class="btn" href="#ydelser">Udforsk ydelser</a></div>
-    </div></div></div></section>
+    <section class="hero" id="top"><div class="wrap"><div class="hero-inner">
+      <div class="eyebrow">Personlig sparring · Økonomi · Forretning</div>
+      <h1>En bedre forståelse.<br><span>Et stærkere grundlag.</span></h1>
+      <p>En personlig og engageret sparringspartner for mindre virksomheder, der ønsker bedre økonomisk overblik og et stærkere forretningsmæssigt fundament.</p>
+      <div class="actions"><a class="btn primary" href="#kontakt">Lad os tage en snak</a><a class="btn" href="#ydelser">Se, hvad jeg kan hjælpe med</a></div>
+    </div></div></section>
 
     <section class="section"><div class="wrap intro-grid">
-      <div><div class="section-label">William Rasmussen Consulting</div><h2>Et skarpere perspektiv.<br>Et stærkere grundlag.</h2><p class="lead">Gode beslutninger begynder med de rigtige spørgsmål. Jeg kombinerer en struktureret, analytisk tilgang med forståelse for de praktiske forhold, der former en virksomheds hverdag.</p></div>
-      <div class="quote">“Målet er ikke mere kompleksitet. Det er større klarhed, bedre overblik og handling med retning.”</div>
+      <div><div class="section-label">Det skal være til at forstå</div><h2>Økonomi behøver ikke være kompliceret.</h2><p class="lead">Det kan være svært at finde tid til at træde et skridt tilbage og se på virksomhedens økonomi og drift. Jeg hjælper med at skabe overblik, stille de nysgerrige spørgsmål og undersøge, hvor der kan være muligheder for forbedring. Altid med udgangspunkt i den virkelighed, du og din virksomhed står i.</p></div>
+      <div class="quote">“God rådgivning begynder med at lytte – og slutter med noget, der giver mening i hverdagen.”</div>
     </div></section>
 
     <section class="section services" id="ydelser"><div class="wrap">
-      <div class="section-label">Hvad jeg tilbyder</div><h2>Rådgivning med fokus på det væsentlige.</h2><p class="lead">En fleksibel tilgang, hvor opgaven og behovet definerer samarbejdet.</p>
+      <div class="section-label">Hvad jeg kan hjælpe med</div><h2>Praktisk hjælp. Klarere overblik.</h2><p class="lead">Vi tager udgangspunkt i det, der fylder hos dig. Samarbejdet kan begynde med en enkelt konkret opgave og udvikle sig derfra.</p>
       <div class="service-grid">
-        <article class="service"><div class="number">01 / Analyse</div><h3>Økonomisk overblik</h3><p>Strukturering af økonomisk information, nøgletal og analyser, der gør det lettere at forstå situationen og prioritere næste skridt.</p></article>
-        <article class="service"><div class="number">02 / Sparring</div><h3>Forretningsudvikling</h3><p>Uafhængig sparring om idéer, muligheder og udfordringer – med blik for både potentiale, realisme og eksekvering.</p></article>
-        <article class="service"><div class="number">03 / Struktur</div><h3>Processer og optimering</h3><p>Identifikation af uhensigtsmæssige arbejdsgange og hjælp til at skabe mere struktur, overblik og effektive processer.</p></article>
+        <article class="service"><div class="number">01 / Økonomi</div><h3>Økonomisk overblik</h3><p>Hjælp til at samle og forstå økonomiske informationer, gennemgå indtægter og udgifter og skabe et mere overskueligt billede af virksomhedens situation.</p></article>
+        <article class="service"><div class="number">02 / Analyse</div><h3>Forretningsanalyse</h3><p>Et nærmere blik på nøgletal, omkostninger, indtjening og arbejdsgange for at undersøge, hvad tallene fortæller – og hvor der er noget at arbejde videre med.</p></article>
+        <article class="service"><div class="number">03 / Sparring</div><h3>Budget og planlægning</h3><p>Praktisk sparring om budgetter, likviditet og økonomiske beslutninger, så du får et bedre grundlag for at planlægge virksomhedens næste skridt.</p></article>
       </div>
     </div></section>
 
     <section class="section approach" id="tilgang"><div class="wrap">
-      <div class="section-label">Min tilgang</div><h2>Grundighed. Uafhængighed. Handling.</h2><p class="lead">Et godt samarbejde skal være enkelt, ærligt og skabe konkret værdi.</p>
+      <div class="section-label">Sådan arbejder jeg</div><h2>Personligt, nysgerrigt og ordentligt.</h2><p class="lead">Du skal kunne stille spørgsmål, vende en idé og tale åbent om det, der er svært. Jeg tror på et samarbejde, hvor der er plads til dialog, og hvor vi sammen finder ud af, hvad der giver mening.</p>
       <div class="approach-grid">
-        <div class="approach-item"><h3>01. Forstå</h3><p>Først skabes et solidt billede af situationen, målene og de faktiske udfordringer.</p></div>
-        <div class="approach-item"><h3>02. Analysér</h3><p>Information omsættes til indsigt. Muligheder og konsekvenser vurderes nøgternt.</p></div>
-        <div class="approach-item"><h3>03. Handl</h3><p>Resultatet er klare anbefalinger og realistiske næste skridt, der kan føres ud i livet.</p></div>
+        <div class="approach-item"><h3>01. Vi taler sammen</h3><p>Jeg starter med at lytte og forstå din virksomhed, dine mål og de udfordringer, du gerne vil have hjælp til.</p></div>
+        <div class="approach-item"><h3>02. Vi undersøger</h3><p>Jeg går grundigt og nysgerrigt til opgaven. Hvis noget kræver mere undersøgelse, siger jeg det – og finder ud af, hvad næste skridt er.</p></div>
+        <div class="approach-item"><h3>03. Vi finder vejen</h3><p>Du får en ærlig og forståelig tilbagemelding med konkrete observationer og realistiske muligheder for at komme videre.</p></div>
       </div>
     </div></section>
 
     <section class="section" id="om"><div class="wrap about-grid">
-      <div class="portrait" role="img" aria-label="Plads til professionelt portrætfoto"><small>Ingen portrætfoto</small></div>
-      <div><div class="section-label">Om William</div><h2>Personlig rådgivning.<br>Analytisk perspektiv.</h2><p class="lead">William Rasmussen Consulting er grundlagt med ambitionen om at gøre rådgivning nærværende, gennemsigtig og anvendelig. Samarbejdet tager udgangspunkt i den enkelte opgave og bygger på ordentlighed, nysgerrighed og en systematisk tilgang.</p></div>
+      <div><div class="section-label">Lidt om mig</div><h2>Jeg er nysgerrig af natur – og glad for at gøre en forskel.</h2><p class="lead">Jeg hedder William, er 22 år og har en stor nysgerrighed på verden omkring mig. Jeg elsker at lære nyt, og især økonomi og forståelsen af, hvordan virksomheder fungerer, kan virkelig fange min interesse.</p><p class="lead">Noget af det, der motiverer mig allermest, er at hjælpe andre mennesker. Det giver mig oprigtig glæde at kunne gøre en positiv forskel – stor eller lille – og mærke, at jeg har gjort en andens dag lidt bedre. Når det kan kombineres med en god samtale om økonomi, forretning og nye idéer, er jeg i mit rette element.</p><p class="lead">Jeg møder mennesker i øjenhøjde, er nysgerrig på deres hverdag og tager mine opgaver seriøst. Jeg påstår ikke, at jeg har alle svarene. Til gengæld går jeg engageret og grundigt til arbejdet, og jeg er ikke bange for at undersøge tingene nærmere for at finde et ordentligt svar.</p></div>
+      <aside class="about-note"><div class="note-mark">“</div><p>Jeg vil gerne være den, du trygt kan ringe til, vende en udfordring med og få hjælp til at skabe lidt mere klarhed.</p></aside>
     </div></section>
 
     <section class="section contact" id="kontakt"><div class="wrap contact-row">
-      <div><div class="section-label">Lad os tage en samtale</div><h2>Har du en opgave eller en idé, du vil vende?</h2><p>Tag kontakt for en uforpligtende indledende samtale om mulighederne for et samarbejde.</p></div>
-      <a class="btn primary" href="#kontakt">Kontakt mig</a>
+      <div><div class="section-label">Skal vi tage en uforpligtende snak?</div><h2>Du behøver ikke have en færdig problemstilling.</h2><p>Måske har du et konkret spørgsmål, måske vil du bare vende en idé eller høre, om jeg kan hjælpe. Du er velkommen til at tage kontakt – så finder vi ud af, om der er et godt match.</p></div>
+      <a class="btn primary" href="mailto:william.henrik.rasmussen@gmail.com?subject=Uforpligtende%20snak%20-%20William%20Rasmussen%20Consulting">Skriv til mig</a>
     </div></section>
   </main>
   <footer><div class="wrap footer-row"><div class="footer-brand">William Rasmussen Consulting</div><div>© <span id="year"></span> William Rasmussen Consulting</div></div></footer>
